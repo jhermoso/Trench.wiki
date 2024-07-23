@@ -5,6 +5,7 @@ This project includes a DDD framework, a series of different kernels, and some f
 The map of the bounded contexts is quite simple.
 
 ![image](https://github.com/user-attachments/assets/25348dd9-26a9-4d2e-bf5e-5511c0092381)
+
 There is only one bounded context (the framework) oriented to support the vertical layers like Dependency Injection, Inversion of Control, Security, Logging, Traceability, Monitoring,  Databases, etc. 
 
 Every single bounded context is divided into a set of specific layers every one with a specific set of responsibilities.
@@ -16,5 +17,8 @@ Over this bounded context, it is possible to add different kernels, a kernel is 
 Another sample will be the ERP kernel where some of the main concepts will be customer, bill, product, or service.
 
 Once we have a technical framework and a business framework we will be able to develop final user applications (software products, modules suits, or simple artifacts)  around the specific domain that solves our kernel. 
+
+![image](https://github.com/user-attachments/assets/16743a3c-5288-400c-9935-8d686b61455e)
+
 
 But the most interesting thing will be at the end of this process where will be possible to automate the generation of specific chatbots to create the end applications based on the kernels.
