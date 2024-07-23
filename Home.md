@@ -4,6 +4,9 @@ This project includes a DDD framework, a series of different kernels, and some f
 
 The map of the bounded contexts is quite simple.
 
+![image](https://github.com/user-attachments/assets/18c35a5e-2db7-4876-9f32-7aed7877967e)
+
+
 There is only one bounded context (the framework) oriented to support the vertical layers like Dependency Injection, Inversion of Control, Security, Logging, Traceability, Monitoring,  Databases, etc. 
 
 Over this bounded context, it is possible to add different kernels, a kernel is a set of basic concepts to solve a problem around a specific domain. For example: for the Machine Vision systems, the main concept to implement is the "Camera", nothing isn't more important than this concept, and solving this concept will solve naturally all the satellite concepts around industrial machine vision like image buffers, image capture, image process, or image transmission. 
