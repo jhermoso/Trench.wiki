@@ -6,7 +6,6 @@ The map of the bounded contexts is quite simple.
 
 ![image](https://github.com/user-attachments/assets/18c35a5e-2db7-4876-9f32-7aed7877967e)
 
-
 There is only one bounded context (the framework) oriented to support the vertical layers like Dependency Injection, Inversion of Control, Security, Logging, Traceability, Monitoring,  Databases, etc. 
 
 Every single bounded context is divided into a set of specific layers every one with a specific set of responsibilities.
