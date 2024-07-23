@@ -1,0 +1,15 @@
+# Trench architecture description.
+
+This project includes a DDD framework, a series of different kernels, and some final application examples.
+
+The map of the bounded contexts is quite simple.
+
+There is only one bounded context (the framework) oriented to support the vertical layers like Dependency Injection, Inversion of Control, Security, Logging, Traceability, Monitoring,  Databases, etc. 
+
+Over this bounded context, it is possible to add different kernels, a kernel is a set of basic concepts to solve a problem around a specific domain. For example: for the Machine Vision systems, the main concept to implement is the "Camera", nothing isn't more important than this concept, and solving this concept will solve naturally all the satellite concepts around industrial machine vision like image buffers, image capture, image process, or image transmission. 
+
+Another sample will be the ERP kernel where some of the main concepts will be customer, bill, product, or service.
+
+Once we have a technical framework and a business framework we will be able to develop final user applications (software products, modules suits, or simple artifacts)  around the specific domain that solves our kernel. 
+
+But the most interesting thing will be at the end of this process where will be possible to automate the generation of specific chatbots to create the end applications based on the kernels.
