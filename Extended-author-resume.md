@@ -7,7 +7,7 @@ Collaborate inside a software development team like a Software full-stack .Net d
 Spanish: Mother Language.   	English: 	C1-C2.		German: 	A2
 
 ### RESUME’S SUMMARY
-I’m working as a Programmer in c# and Microsoft technologies since 2010 in Madrid (Spain) and Bavaria (Germany) in 2016 and remotely since March 2024. 
+I’m working as a Programmer in c# and Microsoft technologies since 2010 in Madrid (Spain) and Bavaria (Germany) in 2016 and remotely since March 2021. 
 I started in computer science in 1981 and professionally in 1985.
 
 Most Common Roles:
