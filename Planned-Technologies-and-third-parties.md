@@ -1,4 +1,4 @@
-## Technology Stack Justifications
+## Technology Stacks
 
 ### 1. Web Development and APIs
 
@@ -58,7 +58,7 @@
 
 - **NHibernate**
   - **Justification**: ORM framework for .NET with robust functionality for object-to-database mapping. Offers flexibility and support for advanced features.
-  - **Alternative**: Hibernate (for Java).
+  - **Alternative**: Entity Framework.
 
 - **SQL Server**
   - **Justification**: Microsoft’s relational database management system that integrates well with the .NET ecosystem.
@@ -96,7 +96,6 @@
 
 - **Visual Studio SDK**
   - **Justification**: Provides tools for extending the Visual Studio IDE, allowing the creation of extensions and custom tools.
-  - **Alternative**: There are no direct alternatives for extending Visual Studio, although some extensions can be created using third-party tools.
 
 - **Matrox SDK**
   - **Justification**: Provides interfaces for working with Matrox video capture and processing hardware.
@@ -108,7 +107,7 @@
 
 - **Irayple SDK**
   - **Justification**: SDK for integration with specific Irayple devices (likely related to vision hardware or cameras).
-  - **Alternative**: No specific alternatives without more information about the device.
+
 
 ### 6. Data Mapping and Transformation
 
@@ -120,7 +119,7 @@
 
 - **XBRL**
   - **Justification**: Markup language for presenting financial and accounting data. Crucial for regulatory compliance in financial reporting.
-  - **Alternative**: No direct alternatives in the specific domain.
+
 
 
 
