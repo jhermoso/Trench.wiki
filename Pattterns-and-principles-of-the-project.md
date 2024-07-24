@@ -1,7 +1,10 @@
 ## Principals
 SOLID
+
 KISS
+
 DDD
+
 
 ## Patterns
 IoC
