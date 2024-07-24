@@ -17,7 +17,7 @@ Before: 		Consultant, Presales, Business Analyst, Commercial Director.
 Education & courses: 
 High School: (IES Leonardo Davinci Majadahonda -Madrid).1978-1983.
 
-PROFESSIONAL EXPERIENCE
+### PROFESSIONAL EXPERIENCE
 
 Germany (Bayern)
 02/2020 – 04/2021: unemployed
