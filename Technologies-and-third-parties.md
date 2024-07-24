@@ -16,6 +16,13 @@ Planned Technologies and third parties to integrate
 * Oracle
 * JSON
 * HTML
+* typescript 
+* Javascript
+* Windows SDK*
+* Visual Studio SDK
+* Matrox SDK
+* Basler SDK
+* Irayple SDK
 * CSS
 * XML
 * XBRL
