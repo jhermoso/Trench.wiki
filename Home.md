@@ -20,5 +20,13 @@ Once we have a technical framework and a business framework we will be able to d
 
 ![image](https://github.com/user-attachments/assets/16743a3c-5288-400c-9935-8d686b61455e)
 
+In Visual Studio, the structure of every bounded context is always the same and is very systematic in every layer. Where the inheritance relationship 
+between the layers of the different bounded contexts are always one-to-one between their layers.
+For every layer, there is a common structure of projects and every project maintains always, the same organization. 
+The naming rule of every project follows this rule:
+
+    [Owner].[Bounded Context Level].[Layer].[type or intention]
+
+Where the Owner is the company or product, the Bounded Context Level can be the framework, the kernel or the end user /product and the type or intention can be Data, contract, or responsibility of the code.
 
 But the most interesting thing will be at the end of this process where will be possible to automate the generation of specific chatbots to create the end applications based on the kernels.
