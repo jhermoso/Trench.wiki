@@ -1,5 +1,5 @@
 ###  **Introduction**
-The objective of this section is not a simple dictionary, this section wants to explain the motivation of some decisions and the ultimate intention of every object.
+The objective of this section is not a simple vocabulary, this section wants to explain the motivation of some decisions and the intention of every concept used in this project and in some cases focus on aspects that are not very evident.
 
 ### **DDD Concepts internal interpretation**
 
@@ -8,7 +8,7 @@ The objective of this section is not a simple dictionary, this section wants to 
 **Entity**: Any mutable object (Class) whose identity is delegated to a specific set of Value Objects (usually only one and of type "struct")- This concept has its contract "IEntity" and like The Value Object also has to implement the "IEquatable" interface but to compare only those value objects which have the mission to represent the identity. 
 
 First consequences: 
-Any entity can be converted to a Value Object but not the opposite.
+Any Entity can be converted to a Value Object but not the opposite without adding an identification.
 It is possible to make DDD without Entities but it is impossible to make DDD without Value Objects. You can check one example with the concept of the "camera" in the machine vision kernel example of this project where the camera is not an entity.
 
 
