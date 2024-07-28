@@ -2,6 +2,7 @@
 * SOLID
 * KISS
 * Ubiquitous language
+* Allow the user to make errors
 
 ## Patterns
 * IoC
