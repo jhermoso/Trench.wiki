@@ -1,7 +1,7 @@
-## **Introduction**
+###  **Introduction**
 The objective of this section is not a simple dictionary, this section wants to explain the motivation of some decisions and the ultimate intention of every object.
 
-## **DDD Concepts internal interpretation**
+### **DDD Concepts internal interpretation**
 
 **Value Object**: Any immutable Object (Class or struct) whose identity depends on its status. So if you want to know if two instances are the same you need to compare every value of accessible property. So a Value Object has to implement the "IEquatable" interface where the Equatability compares every property
 
