@@ -11,5 +11,3 @@ First consequences:
 Any Entity can be converted to a Value Object but not the opposite without adding an identification.
 It is possible to make DDD without Entities but it is impossible to make DDD without Value Objects. You can check one example with the concept of the "camera" in the machine vision kernel example of this project where the camera is not an entity.
 
-**Domain Event**: a good explanation of this is [here](https://learn.microsoft.com/en-us/dotnet/architecture/microservices/microservice-ddd-cqrs-patterns/domain-events-design-implementation) but something that I want highlight is that in the context of software developing an "event," it is always something that happens in the past, but it is not necessary that has been ended, could be only that something has started.
-
